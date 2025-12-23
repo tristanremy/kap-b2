@@ -1,0 +1,44 @@
+{
+  "name": "kap-b2",
+  "version": "1.0.0",
+  "description": "Share on Backblaze B2",
+  "license": "MIT",
+  "repository": "tristanremy/kap-b2",
+  "author": {
+    "name": "Tristan Remy",
+    "url": "https://github.com/tristanremy"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "pnpm build && ava",
+    "prepublishOnly": "pnpm test"
+  },
+  "keywords": [
+    "kap-plugin",
+    "backblaze",
+    "b2",
+    "upload",
+    "share",
+    "storage"
+  ],
+  "kap": {
+    "version": ">=3.0.0"
+  },
+  "dependencies": {
+    "aws4": "^1.13.2"
+  },
+  "devDependencies": {
+    "@types/aws4": "^1.11.6",
+    "@types/node": "^20.0.0",
+    "ava": "^5.3.1",
+    "kap-plugin-test": "^0.5.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
